@@ -1,10 +1,10 @@
 # Claude Code Skills Catalog
 
-> 29 plug-and-play skills for Claude Code — lead gen, outreach, content creation, video editing, and more
+> 31 plug-and-play skills for Claude Code - lead gen, outreach, content creation, video editing, and more
 
 ## What Are Claude Code Skills?
 
-Skills are markdown instruction files that give Claude Code deep domain knowledge and specialized capabilities. Install a skill and Claude instantly knows how to perform complex workflows — from scraping leads to editing videos to writing blog posts.
+Skills are markdown instruction files that give Claude Code deep domain knowledge and specialized capabilities. Install a skill and Claude instantly knows how to perform complex workflows - from scraping leads to editing videos to writing blog posts.
 
 ## Installation
 
@@ -14,11 +14,25 @@ Each skill installs with a single command:
 git clone https://github.com/bohdan-aif/cc-skill-{name}.git ~/.claude/skills/{name}
 ```
 
-Then use the skill's slash command (e.g., `/scrape-leads`) or just describe what you need — Claude Code will automatically use the skill when relevant.
+Then use the skill's slash command (e.g., `/scrape-leads`) or just describe what you need - Claude Code will automatically use the skill when relevant.
+
+## Skill Bundles
+
+Install multiple related skills at once:
+
+| Bundle | Skills | Install |
+|--------|--------|---------|
+| [cc-lead-generation](https://github.com/bohdan-aif/cc-lead-generation) | 11 skills: scraping, enrichment, classification, campaigns | `git clone ... && ./install.sh --all` |
+| [cc-youtube-content](https://github.com/bohdan-aif/cc-youtube-content) | 7 skills: research, scripting, titles, thumbnails, diagrams, analytics | `git clone ... && ./install.sh --all` |
+| [cc-content-repurposing](https://github.com/bohdan-aif/cc-content-repurposing) | 2 skills: shorts extraction, social media publishing | `git clone ... && ./install.sh --all` |
+| [cc-presentations-diagrams](https://github.com/bohdan-aif/cc-presentations-diagrams) | 2 skills: HTML slides, Excalidraw diagrams | `git clone ... && ./install.sh --all` |
+| [cc-seo](https://github.com/bohdan-aif/cc-seo) | 1 skill: SEO blog posts | `git clone ... && ./install.sh --all` |
+| [cc-upwork-outreach](https://github.com/bohdan-aif/cc-upwork-outreach) | 2 skills: job applications, diagrams | `git clone ... && ./install.sh --all` |
+| [cc-skill-development](https://github.com/bohdan-aif/cc-skill-development) | 1 skill: TDD skill creation | `git clone ... && ./install.sh --all` |
 
 ---
 
-## Skills by Category
+## Individual Skills by Category
 
 ### Lead Generation & Enrichment
 
@@ -60,7 +74,15 @@ Then use the skill's slash command (e.g., `/scrape-leads`) or just describe what
 | [youtube-thumbnail](https://github.com/bohdan-aif/cc-skill-youtube-thumbnail) | Generate YouTube thumbnails with Gemini AI | `git clone https://github.com/bohdan-aif/cc-skill-youtube-thumbnail.git ~/.claude/skills/youtube-thumbnail` |
 | [youtube-analytics](https://github.com/bohdan-aif/cc-skill-youtube-analytics) | Analyze YouTube channel performance | `git clone https://github.com/bohdan-aif/cc-skill-youtube-analytics.git ~/.claude/skills/youtube-analytics` |
 | [cross-niche-outliers](https://github.com/bohdan-aif/cc-skill-cross-niche-outliers) | Find viral content patterns across YouTube niches | `git clone https://github.com/bohdan-aif/cc-skill-cross-niche-outliers.git ~/.claude/skills/cross-niche-outliers` |
+| [generate-diagrams](https://github.com/bohdan-aif/cc-skill-generate-diagrams) | Generate hand-drawn whiteboard diagrams from video scripts | `git clone https://github.com/bohdan-aif/cc-skill-generate-diagrams.git ~/.claude/skills/generate-diagrams` |
 | [blog-posts](https://github.com/bohdan-aif/cc-skill-blog-posts) | Write SEO-optimized blog posts for agency websites | `git clone https://github.com/bohdan-aif/cc-skill-blog-posts.git ~/.claude/skills/blog-posts` |
+
+### Content Repurposing
+
+| Skill | Description | Install |
+|-------|-------------|---------|
+| [create-shorts](https://github.com/bohdan-aif/cc-skill-create-shorts) | Extract vertical shorts from long-form video with captions and branding | `git clone https://github.com/bohdan-aif/cc-skill-create-shorts.git ~/.claude/skills/create-shorts` |
+| [post](https://github.com/bohdan-aif/cc-skill-post) | AI social media manager for LinkedIn, X, Instagram, Facebook | `git clone https://github.com/bohdan-aif/cc-skill-post.git ~/.claude/skills/post` |
 
 ### Video Production
 
@@ -68,7 +90,7 @@ Then use the skill's slash command (e.g., `/scrape-leads`) or just describe what
 |-------|-------------|---------|
 | [jump-cut-vad](https://github.com/bohdan-aif/cc-skill-jump-cut-vad) | Remove silences from talking-head videos using neural VAD | `git clone https://github.com/bohdan-aif/cc-skill-jump-cut-vad.git ~/.claude/skills/jump-cut-vad` |
 | [pan-3d-transition](https://github.com/bohdan-aif/cc-skill-pan-3d-transition) | Create 3D pan transitions in Remotion videos | `git clone https://github.com/bohdan-aif/cc-skill-pan-3d-transition.git ~/.claude/skills/pan-3d-transition` |
-| [remotion-best-practices](https://github.com/bohdan-aif/cc-skill-remotion-best-practices) | 37+ reference files for Remotion framework — video creation in React | `git clone https://github.com/bohdan-aif/cc-skill-remotion-best-practices.git ~/.claude/skills/remotion-best-practices` |
+| [remotion-best-practices](https://github.com/bohdan-aif/cc-skill-remotion-best-practices) | 37+ reference files for Remotion framework - video creation in React | `git clone https://github.com/bohdan-aif/cc-skill-remotion-best-practices.git ~/.claude/skills/remotion-best-practices` |
 
 ### Presentations & Diagrams
 
@@ -76,7 +98,6 @@ Then use the skill's slash command (e.g., `/scrape-leads`) or just describe what
 |-------|-------------|---------|
 | [frontend-slides](https://github.com/bohdan-aif/cc-skill-frontend-slides) | Create animation-rich HTML presentations | `git clone https://github.com/bohdan-aif/cc-skill-frontend-slides.git ~/.claude/skills/frontend-slides` |
 | [excalidraw-diagrams](https://github.com/bohdan-aif/cc-skill-excalidraw-diagrams) | Generate Excalidraw diagrams with Gemini AI | `git clone https://github.com/bohdan-aif/cc-skill-excalidraw-diagrams.git ~/.claude/skills/excalidraw-diagrams` |
-| [generate-diagrams](https://github.com/bohdan-aif/cc-skill-generate-diagrams) | Generate implementation breakdown diagrams | `git clone https://github.com/bohdan-aif/cc-skill-generate-diagrams.git ~/.claude/skills/generate-diagrams` |
 
 ### Meta / Skill Development
 
@@ -96,7 +117,7 @@ Then use the skill's slash command (e.g., `/scrape-leads`) or just describe what
 ## Requirements
 
 - [Claude Code](https://claude.com/claude-code) CLI installed
-- Some skills require API keys (check each skill's README for details)
+- API keys vary by skill - check each skill's README for details
 
 ## License
 
